@@ -1,6 +1,9 @@
 command_id: 7E0.7E8.22F442
 test_cases:
 - expected_values:
+    S_BAT_V_7E0: 13.891
+  response: 7E80562F4423643
+- expected_values:
     S_BAT_V_7E0: 14.004
   response: 7E80562F44236B4
 - expected_values:
