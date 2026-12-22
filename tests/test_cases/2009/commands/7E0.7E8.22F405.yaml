@@ -4,5 +4,5 @@ test_cases:
     S_CYL_HEAD_T_7E0_2: 35
   response: 7E80462F4054B
 - expected_values:
-    S_CYL_HEAD_T_7E0_2: 94
-  response: 7E80462F40586
+    S_CYL_HEAD_T_7E0_2: 96
+  response: 7E80462F40588
