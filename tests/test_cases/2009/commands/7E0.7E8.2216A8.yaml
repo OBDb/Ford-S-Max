@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.2216A8
 test_cases:
 - expected_values:
-    S_MAX_IAT_2: 2.22222
-  response: 7E8056216A80024
+    S_MAX_IAT_2: -2.2222222284540294e-07
+  response: 7E8056216A80020
 - expected_values:
     S_MAX_IAT_2: 38.88889
   response: 7E8056216A80066

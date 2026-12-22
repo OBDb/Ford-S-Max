@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.22F405
 test_cases:
 - expected_values:
-    S_CYL_HEAD_T_7E0_2: 35
-  response: 7E80462F4054B
+    S_CYL_HEAD_T_7E0_2: 1
+  response: 7E80462F40529
 - expected_values:
     S_CYL_HEAD_T_7E0_2: 96
   response: 7E80462F40588
