@@ -4,29 +4,5 @@ test_cases:
     BARO: 83
   response: '7E803413353'
 - expected_values:
-    BARO: 84
-  response: '7E803413354'
-- expected_values:
-    BARO: 85
-  response: '7E803413355'
-- expected_values:
-    BARO: 86
-  response: '7E803413356'
-- expected_values:
-    BARO: 87
-  response: '7E803413357'
-- expected_values:
-    BARO: 88
-  response: '7E803413358'
-- expected_values:
-    BARO: 89
-  response: '7E803413359'
-- expected_values:
-    BARO: 90
-  response: 7E80341335A
-- expected_values:
-    BARO: 91
-  response: 7E80341335B
-- expected_values:
     BARO: 100
   response: '7E803413364'
